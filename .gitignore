@@ -1,0 +1,7 @@
+.metadata/
+node_modules/
+target/
+.env
+.classpath
+.project
+.settings/
